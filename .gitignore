@@ -1,0 +1,29 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Generated report outputs (figures, tables, results), rebuilt by the scripts in ml/
+/report/
+
+# Python virtual environment and caches
+/.venv/
+__pycache__/
+
+# Kotlin compiler cache
+/.kotlin/
+
+# Not part of the Android project: sensor data, ML analysis scripts
+/data/
+/ml/
